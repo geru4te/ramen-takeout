@@ -79,11 +79,11 @@
     "memo": "",
     "lineUserId": "U4f4b1af4d8270722f1c111d55f78190d",
     "lineUserName": "terushige uchida",
-    "status": "COOKING",
+    "status": "READY",
     "createdAt": "2026-12-09T03:44:43.039Z",
     "targetTimestamp": 1796788806728,
     "estimatedMinutes": 15,
-    "readyAt": null,
+    "readyAt": "2026-12-09T03:45:23.614Z",
     "userOrderStats": {
       "totalCount": 18,
       "monthlyCount": 6,
