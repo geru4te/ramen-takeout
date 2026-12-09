@@ -1,5 +1,99 @@
 [
   {
+    "id": "ord_1796787883039_17t0",
+    "orderNumber": "44K",
+    "items": [
+      {
+        "cartUid": "1796787862121_4igh",
+        "id": "r1",
+        "name": "ミニラーメン",
+        "category": "ラーメン",
+        "price": 750,
+        "containerFee": 0,
+        "requiredTickets": [
+          {
+            "name": "ミニラーメン券",
+            "price": 750
+          }
+        ],
+        "freeToppings": [
+          "ニンニク",
+          "アブラ"
+        ],
+        "paidToppings": [],
+        "itemTotal": 750
+      },
+      {
+        "cartUid": "1796787869290_53ic",
+        "id": "r3",
+        "name": "ラーメン",
+        "category": "ラーメン",
+        "price": 800,
+        "containerFee": 0,
+        "requiredTickets": [
+          {
+            "name": "ラーメン券",
+            "price": 800
+          }
+        ],
+        "freeToppings": [],
+        "paidToppings": [
+          {
+            "id": "t8",
+            "name": "のり（4枚）",
+            "price": 100,
+            "requiredTickets": [
+              {
+                "name": "のり券",
+                "price": 100
+              }
+            ],
+            "soldOut": false
+          }
+        ],
+        "itemTotal": 900
+      }
+    ],
+    "tickets": [
+      {
+        "name": "ミニラーメン券",
+        "price": 750,
+        "quantity": 1,
+        "subtotal": 750
+      },
+      {
+        "name": "ラーメン券",
+        "price": 800,
+        "quantity": 1,
+        "subtotal": 800
+      },
+      {
+        "name": "のり券",
+        "price": 100,
+        "quantity": 1,
+        "subtotal": 100
+      }
+    ],
+    "totalAmount": 1650,
+    "note": "",
+    "memo": "",
+    "lineUserId": "U4f4b1af4d8270722f1c111d55f78190d",
+    "lineUserName": "terushige uchida",
+    "status": "RECEIVED",
+    "createdAt": "2026-12-09T03:44:43.039Z",
+    "targetTimestamp": null,
+    "estimatedMinutes": null,
+    "readyAt": null,
+    "userOrderStats": {
+      "totalCount": 18,
+      "monthlyCount": 6,
+      "totalBowlCount": 19,
+      "monthlyBowlCount": 7,
+      "isContainerFree": true,
+      "savedContainerFee": 200
+    }
+  },
+  {
     "id": "ord_1795572175819_qkor",
     "orderNumber": "8V4",
     "items": [
